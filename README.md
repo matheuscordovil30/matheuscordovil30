@@ -37,7 +37,7 @@ Solução de análise de dados desenvolvida com Python, SQL e Streamlit para ide
 - Bacharelado em Direito.
 
 ### 📫 Contato
-
+- E-mail profissional: matheuscordovil30@gmail.com
 
 
 
